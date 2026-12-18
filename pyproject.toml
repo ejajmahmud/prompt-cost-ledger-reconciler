@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-cost-ledger-reconciler"
+version = "0.1.0"
+description = "Reconciles LLM gateway usage logs across uncached input, cache-read, cache-write, reasoning, and output token tiers against provider rate cards"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+prompt-cost-ledger-reconciler = "prompt_cost_ledger_reconciler.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["prompt_cost_ledger_reconciler*"]
